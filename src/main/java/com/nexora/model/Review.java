@@ -11,6 +11,8 @@ public class Review {
     private String content;
     private Timestamp createdAt;
     private String fullname; // JOIN tu nguoidung
+    private String email; // JOIN tu nguoidung
+    private String productName; // JOIN tu products
 
     public Review() {}
 
@@ -28,4 +30,8 @@ public class Review {
     public void setCreatedAt(Timestamp createdAt) { this.createdAt = createdAt; }
     public String getFullname() { return fullname; }
     public void setFullname(String fullname) { this.fullname = fullname; }
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
+    public String getProductName() { return productName; }
+    public void setProductName(String productName) { this.productName = productName; }
 }

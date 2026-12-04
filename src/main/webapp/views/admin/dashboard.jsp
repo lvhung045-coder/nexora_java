@@ -13,10 +13,10 @@
         <div class="stat-icon gold"><i class="fas fa-tshirt"></i></div>
         <div class="stat-info"><h3>${TốtalProducts}</h3><p>Sản phẩm</p></div>
     </div>
-    <div class="stat-card">
+    <a href="${pageContext.request.contextPath}/admin/reviews" class="stat-card" style="text-decoration:none;">
         <div class="stat-icon blue"><i class="fas fa-star"></i></div>
         <div class="stat-info"><h3>${TốtalReviews}</h3><p>Đánh giá</p></div>
-    </div>
+    </a>
     <div class="stat-card">
         <div class="stat-icon red"><i class="fas fa-shopping-bag"></i></div>
         <div class="stat-info"><h3>${TốtalOrders}</h3><p>Đơn hàng</p></div>

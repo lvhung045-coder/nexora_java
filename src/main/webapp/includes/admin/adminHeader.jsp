@@ -71,6 +71,9 @@
             <a href="${pageContext.request.contextPath}/admin/products" class="${pageContext.request.servletPath.contains('products') ? 'active' : ''}">
                 <i class="fas fa-tshirt"></i> Sản phẩm
             </a>
+            <a href="${pageContext.request.contextPath}/admin/reviews" class="${pageContext.request.servletPath.contains('reviews') ? 'active' : ''}">
+                <i class="fas fa-star"></i> Đánh giá
+            </a>
             <a href="${pageContext.request.contextPath}/admin/categories" class="${pageContext.request.servletPath.contains('categories') ? 'active' : ''}">
                 <i class="fas fa-tags"></i> Danh mục
             </a>
